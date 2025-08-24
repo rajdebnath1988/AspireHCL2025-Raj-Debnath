@@ -1,0 +1,19 @@
+#name of the workflow
+name: First Workflow
+
+#Trigger
+on:
+ push  #event
+
+jobs:
+  echo-statement: #jobname
+    runs-on: ubuntu-latest #github hosted runeer
+    steps:
+     - name: Echo
+       run: echo " Welcome to first workflow "
+    
+  display-info:
+    runs-on: windows-latest #github hosted runeer
+    steps:
+     - name: Echo
+       run: echo " Welcome to first workflow " 
